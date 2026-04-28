@@ -1,0 +1,477 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		12F51FBB1C8807524955E07A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 79417E0634A11C34B84411FE /* Assets.xcassets */; };
+		2BC36D61D9005B307F671387 /* FileTemplates.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA9A1699212E254D4BC6E5D9 /* FileTemplates.swift */; };
+		42A4665FBE087933567848C8 /* FinderSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D0F2BB89EC98814519F5A6 /* FinderSync.swift */; };
+		632017DC4ECCEC6FDEFFB7C9 /* rightNovaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2433DF999DFAD221BC4B0BC /* rightNovaApp.swift */; };
+		6D8CE21C5CE78DFAD17336A3 /* FinderSync.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C9AB411832265A761418155 /* FinderSync.framework */; };
+		721C7140DB95231C6E97C69B /* FileCreator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 774676764C250215EB058DBA /* FileCreator.swift */; };
+		82A0E28696162935545836FA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDC894FA587BF9603F40A654 /* ContentView.swift */; };
+		96AC432ADEB25E89F95946AB /* MenuBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CDB324D4A773C63DFD96F5C /* MenuBuilder.swift */; };
+		F0B1B531D1CC2BD8543AB4EA /* rightNovaFinderExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A9973B16EC264F5DB2363A62 /* rightNovaFinderExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B8349A69692D86A6BD37DE51 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2E88EE093C9A4384B844C848 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 08D93B96AFCE510041D92062;
+			remoteInfo = rightNovaFinderExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		68DD3477D4127EAB178AC3AF /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F0B1B531D1CC2BD8543AB4EA /* rightNovaFinderExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0CDB324D4A773C63DFD96F5C /* MenuBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBuilder.swift; sourceTree = "<group>"; };
+		74D0F2BB89EC98814519F5A6 /* FinderSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderSync.swift; sourceTree = "<group>"; };
+		774676764C250215EB058DBA /* FileCreator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileCreator.swift; sourceTree = "<group>"; };
+		79417E0634A11C34B84411FE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7C9AB411832265A761418155 /* FinderSync.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FinderSync.framework; path = System/Library/Frameworks/FinderSync.framework; sourceTree = SDKROOT; };
+		A96F91AC082C61F283BCC739 /* rightNova.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = rightNova.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A9973B16EC264F5DB2363A62 /* rightNovaFinderExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = rightNovaFinderExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA9A1699212E254D4BC6E5D9 /* FileTemplates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileTemplates.swift; sourceTree = "<group>"; };
+		B2433DF999DFAD221BC4B0BC /* rightNovaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = rightNovaApp.swift; sourceTree = "<group>"; };
+		BDC894FA587BF9603F40A654 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B38F2F7CB49C089CDF9770C5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D8CE21C5CE78DFAD17336A3 /* FinderSync.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		70B542BF47B3B0558AC926A8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7C9AB411832265A761418155 /* FinderSync.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7E9F20126B95779EB319F2AD /* rightNova */ = {
+			isa = PBXGroup;
+			children = (
+				79417E0634A11C34B84411FE /* Assets.xcassets */,
+				BDC894FA587BF9603F40A654 /* ContentView.swift */,
+				B2433DF999DFAD221BC4B0BC /* rightNovaApp.swift */,
+			);
+			path = rightNova;
+			sourceTree = "<group>";
+		};
+		B5FC0FC18C37B496B6FD0486 = {
+			isa = PBXGroup;
+			children = (
+				7E9F20126B95779EB319F2AD /* rightNova */,
+				D8D46F9FB4C85153C0CE9128 /* rightNovaFinderExtension */,
+				70B542BF47B3B0558AC926A8 /* Frameworks */,
+				DEA67885D684202494D86361 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D8D46F9FB4C85153C0CE9128 /* rightNovaFinderExtension */ = {
+			isa = PBXGroup;
+			children = (
+				774676764C250215EB058DBA /* FileCreator.swift */,
+				AA9A1699212E254D4BC6E5D9 /* FileTemplates.swift */,
+				74D0F2BB89EC98814519F5A6 /* FinderSync.swift */,
+				0CDB324D4A773C63DFD96F5C /* MenuBuilder.swift */,
+			);
+			path = rightNovaFinderExtension;
+			sourceTree = "<group>";
+		};
+		DEA67885D684202494D86361 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A96F91AC082C61F283BCC739 /* rightNova.app */,
+				A9973B16EC264F5DB2363A62 /* rightNovaFinderExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		08D93B96AFCE510041D92062 /* rightNovaFinderExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8ADA292A0A66A61B9C6C2A78 /* Build configuration list for PBXNativeTarget "rightNovaFinderExtension" */;
+			buildPhases = (
+				E5AE18EB80D85D6697CD6C34 /* Sources */,
+				B38F2F7CB49C089CDF9770C5 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = rightNovaFinderExtension;
+			packageProductDependencies = (
+			);
+			productName = rightNovaFinderExtension;
+			productReference = A9973B16EC264F5DB2363A62 /* rightNovaFinderExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		49483C2308322D69205D5CD7 /* rightNova */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A56F1C4278DB0A7E3F4CA835 /* Build configuration list for PBXNativeTarget "rightNova" */;
+			buildPhases = (
+				6CE52F4901ACD7D6DC4D0495 /* Sources */,
+				9315C422091A64D02E89BF08 /* Resources */,
+				68DD3477D4127EAB178AC3AF /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BEF70911BDDA3A3A96661E6D /* PBXTargetDependency */,
+			);
+			name = rightNova;
+			packageProductDependencies = (
+			);
+			productName = rightNova;
+			productReference = A96F91AC082C61F283BCC739 /* rightNova.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2E88EE093C9A4384B844C848 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					08D93B96AFCE510041D92062 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					49483C2308322D69205D5CD7 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 7CFBCB6A4A4A8FC49FF31053 /* Build configuration list for PBXProject "rightNova" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B5FC0FC18C37B496B6FD0486;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DEA67885D684202494D86361 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				49483C2308322D69205D5CD7 /* rightNova */,
+				08D93B96AFCE510041D92062 /* rightNovaFinderExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9315C422091A64D02E89BF08 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				12F51FBB1C8807524955E07A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6CE52F4901ACD7D6DC4D0495 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				82A0E28696162935545836FA /* ContentView.swift in Sources */,
+				632017DC4ECCEC6FDEFFB7C9 /* rightNovaApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E5AE18EB80D85D6697CD6C34 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				721C7140DB95231C6E97C69B /* FileCreator.swift in Sources */,
+				2BC36D61D9005B307F671387 /* FileTemplates.swift in Sources */,
+				42A4665FBE087933567848C8 /* FinderSync.swift in Sources */,
+				96AC432ADEB25E89F95946AB /* MenuBuilder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BEF70911BDDA3A3A96661E6D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 08D93B96AFCE510041D92062 /* rightNovaFinderExtension */;
+			targetProxy = B8349A69692D86A6BD37DE51 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5058E18EEF3694682D6AA707 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = rightNova/rightNova.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = rightNova/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rightnova.rightNova;
+				PRODUCT_NAME = rightNova;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		5D7F525BE659340F6BF7865E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		77F955DF96DF4A52F32BA89E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = rightNovaFinderExtension/rightNovaFinderExtension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = rightNovaFinderExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rightnova.rightNova.rightNovaFinderExtension;
+				PRODUCT_NAME = rightNovaFinderExtension;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		D20B90893429BDF0B16CB2CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		EF10A9E9D1FF39AB1A933B96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = rightNova/rightNova.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = rightNova/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rightnova.rightNova;
+				PRODUCT_NAME = rightNova;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		FD56850D71363AB0AA71915B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = rightNovaFinderExtension/rightNovaFinderExtension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = rightNovaFinderExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rightnova.rightNova.rightNovaFinderExtension;
+				PRODUCT_NAME = rightNovaFinderExtension;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7CFBCB6A4A4A8FC49FF31053 /* Build configuration list for PBXProject "rightNova" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D20B90893429BDF0B16CB2CA /* Debug */,
+				5D7F525BE659340F6BF7865E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8ADA292A0A66A61B9C6C2A78 /* Build configuration list for PBXNativeTarget "rightNovaFinderExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				77F955DF96DF4A52F32BA89E /* Debug */,
+				FD56850D71363AB0AA71915B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A56F1C4278DB0A7E3F4CA835 /* Build configuration list for PBXNativeTarget "rightNova" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5058E18EEF3694682D6AA707 /* Debug */,
+				EF10A9E9D1FF39AB1A933B96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2E88EE093C9A4384B844C848 /* Project object */;
+}
