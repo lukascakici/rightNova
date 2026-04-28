@@ -8,17 +8,17 @@ struct MenuBarContent: View {
 
         Divider()
 
-        Button("Eklenti Ayarları…") {
+        Button("Extension Settings…") {
             openExtensionSettings()
         }
 
-        Button("Hakkında") {
+        Button("About rightNova") {
             openAbout()
         }
 
         Divider()
 
-        Button("Çıkış") {
+        Button("Quit") {
             NSApplication.shared.terminate(nil)
         }
         .keyboardShortcut("q")
