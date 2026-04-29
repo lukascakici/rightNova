@@ -27,3 +27,6 @@ Package.resolved
 
 # Distribution artifacts (uploaded to GitHub Releases instead)
 *.dmg
+
+# Claude
+.claude/
