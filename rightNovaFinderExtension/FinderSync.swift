@@ -70,4 +70,19 @@ class FinderSync: FIFinderSync {
         os_log("Creating kind=%{public}@ in %{public}@", log: log, String(describing: kind), folder.path)
         FileCreator.createFile(kind: kind, in: folder)
     }
+
+    @objc func openActivityMonitor(_ sender: NSMenuItem) {
+        os_log("openActivityMonitor fired", log: log)
+        if let url = NSWorkspace.shared.urlForApplication(withBundleIdentifier: "com.apple.ActivityMonitor") {
+            let configuration = NSWorkspace.OpenConfiguration()
+            NSWorkspace.shared.openApplication(at: url, configuration: configuration, completionHandler: { (app, error) in
+                if let error = error {
+                    os_log("Failed to open Activity Monitor: %{public}@", log: self.log, type: .error, error.localizedDescription)
+                }
+            })
+        } else {
+            os_log("Could not find Activity Monitor", log: log, type: .error)
+            NSSound.beep()
+        }
+    }
 }

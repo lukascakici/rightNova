@@ -87,6 +87,17 @@ enum MenuBuilder {
             submenu.addItem(makeItem(for: kind))
         }
 
+        submenu.addItem(.separator())
+        submenu.addItem(makeCategory(title: "Apps", image: "app"))
+        
+        let activityMonitorItem = NSMenuItem(
+            title: "Activity Monitor",
+            action: #selector(FinderSync.openActivityMonitor(_:)),
+            keyEquivalent: ""
+        )
+        activityMonitorItem.image = symbolImage(named: "waveform.path.ecg")
+        submenu.addItem(activityMonitorItem)
+
         return root
     }
 
